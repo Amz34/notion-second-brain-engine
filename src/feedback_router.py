@@ -8,7 +8,7 @@ from typing import Dict, Any, List
 class FeedbackRouterAgent:
     def __init__(self):
         self.rules = {
-            "Bug / Urgent": ["crash", "error", "failed", "down", "broken", "critical", "bug", "timeout"],
+            "Bug / Urgent": ["crash", "error", "failed", "down", "broken", "critical", "bug", "timeout", "timed out"],
             "Feature Request": ["wish", "could you add", "support for", "feature", "enhancement", "integrate"],
             "Billing / Contract": ["invoice", "pricing", "charge", "refund", "subscription", "contract", "mrr", "upgrade"],
             "Agent Performance": ["slow", "latency", "hallucination", "accuracy", "context", "token limit"]
